@@ -41,31 +41,31 @@ Monitoring Devices → Zabbix Server → PostgreSQL
 
 ## Network Monitoring Dashboard
 
-![Dashboard](screenshots/dashboard.webp)
+![Dashboard](screenshots/dashboard.webp.png)
 
 ## Discord Notification Log
 
-![Notification Log](screenshots/notification-log.webp)
+![Notification Log](screenshots/notification-log.webp.png)
 
 ## Active Network Problems
 
-![Active Problems](screenshots/active-problems.webp)
+![Active Problems](screenshots/active-problems.webp.png)
 
 ## Network Problems Overview
 
-![Severity Overview](screenshots/severity-overview.webp)
+![Severity Overview](screenshots/severity-overview.webp.png)
 
 ## Network Response Time
 
-![Response Time](screenshots/latency.webp)
+![Response Time](screenshots/latency.webp.png)
 
 ## Packet Loss Monitoring
 
-![Packet Loss](screenshots/packet-loss.webp)
+![Packet Loss](screenshots/packet-loss.webp.png)
 
 ## Network Device Performance
 
-![Device Performance](screenshots/device-performance.webp)
+![Device Performance](screenshots/device-performance.webp.png)
 
 ## Automation Scripts
 
