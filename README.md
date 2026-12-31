@@ -41,29 +41,31 @@ Monitoring Devices → Zabbix Server → PostgreSQL
 
 ## Network Monitoring Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Cuplikan%20layar%202026-12-31%20132934.webp)
 
-## Host Monitoring
+## Automated Discord Notification Log
 
-![Hosts](screenshots/hosts.png)
+![Notification Log](screenshots/Cuplikan%20layar%202026-12-31%20134542.webp)
+
+## Active Network Problems
+
+![Active Problems](screenshots/Cuplikan%20layar%202026-12-31%20134556.webp)
+
+## Network Problems Overview
+
+![Problems Overview](screenshots/Cuplikan%20layar%202026-12-31%20134603.webp)
 
 ## Network Response Time
 
-![Latency](screenshots/latency.png)
+![Response Time](screenshots/Cuplikan%20layar%202026-12-31%20134624.webp)
 
 ## Packet Loss Monitoring
 
-![Packet Loss](screenshots/packet-loss.png)
+![Packet Loss](screenshots/Cuplikan%20layar%202026-12-31%20134637.webp)
 
-## Automated Discord Notifications
+## Network Device Performance
 
-Problem notification:
-
-![Problem Alert](screenshots/discord-problem.png)
-
-Recovery notification:
-
-![Recovery Alert](screenshots/discord-recovery.png)
+![Device Performance](screenshots/Cuplikan%20layar%202026-12-31%20134646.webp)
 
 ## Automation Scripts
 
